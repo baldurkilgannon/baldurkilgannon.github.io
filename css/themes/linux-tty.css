@@ -1,0 +1,76 @@
+/* Linux tty theme  (html.th-dos) */
+html.th-dos{--bg:#000;--ink:#aaaaaa;--dim:#808080;--line:#aaaaaa;--panel:#000;--surf2:#000;--cyan:#55ffff;--blue:#5555ff;--mono:'IBM VGA','IBM Plex Mono',ui-monospace,monospace;--sans:'IBM VGA','IBM Plex Mono',ui-monospace,monospace}
+html.th-dos *{text-shadow:none!important}
+html.th-dos body{background:#000;color:#aaaaaa;font-size:18px;line-height:1.5;-webkit-font-smoothing:none}
+html.th-dos body::before,html.th-dos body::after{display:none}
+html.th-dos .status,html.th-dos nav.top{background:#000;border-bottom:1px solid #aaaaaa}
+html.th-dos .live{color:#55ff55}
+html.th-dos .live i{background:#55ff55;box-shadow:none;border-radius:0}
+html.th-dos nav.top ul a{color:#5555ff;font-weight:600}
+html.th-dos nav.top ul a:hover{color:#55ffff}
+html.th-dos .brand{color:#55ff55;font-family:var(--mono);font-weight:600}
+html.th-dos h2{background:none;color:#fff;filter:none;-webkit-background-clip:border-box;background-clip:border-box;font:400 clamp(32px,3.6vw,48px)/1.15 var(--mono);letter-spacing:0}
+html.th-dos h2 .p{color:#55ff55;opacity:1}
+html.th-dos .eyebrow{color:#aaaaaa;letter-spacing:0}
+html.th-dos .eyebrow::before{content:'[  ';color:#aaaaaa}
+html.th-dos .eyebrow::after{content:'  ]';color:#aaaaaa}
+html.th-dos .topics,html.th-dos .tag,html.th-dos .grp,html.th-dos .log .when{color:#ffff55}
+html.th-dos .go,html.th-dos .card .go,html.th-dos .opsinfo .go{color:#55ffff}
+html.th-dos .ascii,html.th-dos .ascii span{color:#fff}
+html.th-dos .role{color:#fff}
+html.th-dos .term,html.th-dos .card,html.th-dos .readout,html.th-dos .contact,html.th-dos table.modtbl,html.th-dos .wave,html.th-dos .huepop,html.th-dos .fig{border:1px solid #aaaaaa;box-shadow:none;background:#000}
+html.th-dos .fig{filter:grayscale(1) brightness(1.15)}
+html.th-dos .term .bar{background:#aaaaaa;color:#000;border:0}
+html.th-dos .term .bar i{background:#000}
+html.th-dos .term .bar .dip small{color:#000}
+html.th-dos .out .c,html.th-dos .term label{color:#55ff55}
+html.th-dos .nf dt{color:#55ffff}
+html.th-dos .nf pre{color:#5555ff}
+html.th-dos .card h3,html.th-dos .feat h3,html.th-dos .modtbl td b,html.th-dos .opsinfo h3,html.th-dos .readout h3,html.th-dos .art{color:#fff}
+html.th-dos .card:hover,html.th-dos .card:focus-visible{background:#aaaaaa;border-color:#aaaaaa}
+html.th-dos .card:hover *,html.th-dos .card:focus-visible *{color:#000!important}
+html.th-dos .btn,html.th-dos .tg,html.th-dos .pre,html.th-dos .chips span{background:#000;color:#55ffff;border:1px solid #555555;box-shadow:none}
+html.th-dos .btn.pri{background:#0000aa;color:#fff;border-color:#5555ff}
+html.th-dos .btn:hover,html.th-dos .tg:hover,html.th-dos .pre:hover,html.th-dos .pre.on{background:#aaaaaa;color:#000}
+html.th-dos .tg b{color:#55ff55}
+html.th-dos .stats div{border-left-color:#5555ff}
+html.th-dos .stats b{color:#fff}
+html.th-dos .skills dt{color:#55ffff}
+html.th-dos .log{border-left-color:#555}
+html.th-dos .log li::before{background:#55ff55;box-shadow:none;border-radius:0}
+html.th-dos .sd.live{background:#55ff55;box-shadow:none}
+html.th-dos .wave i{background:#55ffff;box-shadow:none}
+html.th-dos .soc a{color:#5555ff}
+html.th-dos .tr rect{stroke:#55ff55;filter:none}
+html.th-dos .cn{border-color:#55ff55;filter:none}
+/* tty: int10h-style panels in blue */
+html.th-dos{--pan:#262e3e;--pan2:#1b2130;--rule:#9aa3b5}
+html.th-dos :is(#projects,#ops,#music,#contact)>.wrap,html.th-dos #log .two>div{position:relative;background:var(--pan);border:1px solid var(--rule);box-shadow:inset 0 0 0 7px var(--pan),inset 0 0 0 8px var(--rule),12px 12px 0 #000;padding:58px clamp(20px,2.6vw,40px) 34px}
+html.th-dos #log .two{gap:40px}
+html.th-dos .contact{border-radius:0}
+html.th-dos section .eyebrow{display:none}
+html.th-dos section h2{position:absolute;top:-20px;left:50%;transform:translateX(-50%);margin:0;padding:8px 30px;background:#0000aa;color:#fff;font:400 20px/1.2 var(--mono)!important;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;box-shadow:8px 8px 0 #000;z-index:2}
+html.th-dos section h2 .p{color:#55ffff}
+html.th-dos .grp,html.th-dos .topics,html.th-dos .opsinfo h3{color:#55ffff}
+html.th-dos .term,html.th-dos .card,html.th-dos .readout,html.th-dos table.modtbl,html.th-dos .wave,html.th-dos .fig,html.th-dos .huepop{background:var(--pan2);border:1px solid #6b7385;box-shadow:6px 6px 0 #000}
+html.th-dos .term .bar{background:#0000aa;color:#fff}
+html.th-dos .term .bar i{background:#fff}
+html.th-dos .term .bar .dip small{color:#fff}
+html.th-dos .modtbl th{background:#000;color:#fff;border-bottom:1px solid #6b7385}
+html.th-dos .modtbl td{border-bottom:1px solid #4a5263;border-right:0}
+html.th-dos .modtbl tbody tr:nth-child(odd){background:#1b2130}
+html.th-dos .modtbl tbody tr:nth-child(even){background:#232a39}
+html.th-dos .modtbl td b{color:#55ffff}
+html.th-dos .modtbl tbody tr:first-child td b{color:#fff}
+html.th-dos .card:hover,html.th-dos .card:focus-visible{background:#0000aa;border-color:#55ffff;transform:none!important}
+html.th-dos .crain,html.th-dos .tr,html.th-dos .cn{display:none!important}
+html.th-dos .card:hover *,html.th-dos .card:focus-visible *{color:#fff!important}
+html.th-dos .btn,html.th-dos .tg,html.th-dos .pre{background:#000;color:#55ffff;border:1px solid #6b7385;box-shadow:4px 4px 0 #000}
+html.th-dos .btn.pri{background:#0000aa;color:#fff;border-color:#0000aa}
+html.th-dos .btn:hover,html.th-dos .tg:hover,html.th-dos .pre:hover,html.th-dos .pre.on{background:#0000aa;color:#fff}
+html.th-dos .chips span{background:#0000aa;color:#fff;border:0;box-shadow:3px 3px 0 #000}
+html.th-dos .tr rect{stroke:#55ffff}
+html.th-dos .cn{border-color:#55ffff}
+html.th-dos :is(.status,nav.top ul,.out,.term form,.term input,.term label,.chips span,.tag,.readout .r,.readout .k,.legend,.log .when,.stats span,.modtbl td,.modtbl td span,.modtbl th,.skills dt,.topics,.go,.grp,.fsm,.mods small,.soc,footer,.eyebrow,.nf,.opsinfo .go,.huepop p,.tg,.pre,.btn,.bits){font-size:18px!important}
+html.th-dos body :is(.sub,.lede,.card p,.log p,.pts,.readout p,.skills dd,.role,.card h3,.modtbl td b,.opsinfo h3,.log h3){font-size:18px!important;line-height:1.55}
+html.th-dos .term{height:480px}

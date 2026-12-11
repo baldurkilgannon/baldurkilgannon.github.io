@@ -1,0 +1,8 @@
+/* DEC Amber theme  (html.th-dec) */
+html.th-dec{--mono:'Glass TTY VT220','VT323',monospace;--sans:'Glass TTY VT220','VT323',monospace}
+html.th-dec :is(.status,nav.top ul,.out,.term form,.term input,.term label,.chips span,.tag,.readout .r,.readout .k,.legend,.log .when,.stats span,.modtbl td,.modtbl td span,.modtbl th,.skills dt,.topics,.go,.grp,.fsm,.mods small,.soc,footer,.eyebrow,.nf,.opsinfo .go,.huepop p,.tg,.pre,.btn,.bits){font-size:20px!important;line-height:1.25}
+html.th-dec body :is(.sub,.lede,.card p,.log p,.pts,.readout p,.skills dd,.role,.card h3,.modtbl td b,.opsinfo h3,.log h3){font-size:24px!important;line-height:1.25}
+html.th-dec h2{font-size:clamp(36px,4.6vw,56px)}
+html.th-dec .ascii{font:400 clamp(48px,6vw,84px)/1.05 'Glass TTY VT220',monospace}
+html.th-dec .nf pre{font:400 64px/1 'Glass TTY VT220',monospace!important}
+html.th-dec .term,html.th-dec .out,html.th-dec .term input,html.th-dec .term label{font-family:'Glass TTY VT220',monospace}

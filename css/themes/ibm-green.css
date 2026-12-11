@@ -1,0 +1,9 @@
+/* IBM Green theme  (html.th-ibm) */
+html.th-ibm{--mono:'IBM MDA','IBM Plex Mono',monospace;--sans:'IBM MDA','IBM Plex Mono',monospace}
+html.th-ibm :is(.status,nav.top ul,.out,.term form,.term input,.term label,.chips span,.tag,.readout .r,.readout .k,.legend,.log .when,.stats span,.modtbl td,.modtbl td span,.modtbl th,.skills dt,.topics,.go,.grp,.fsm,.mods small,.soc,footer,.eyebrow,.nf,.opsinfo .go,.huepop p,.tg,.pre,.btn,.bits){font-size:16px!important}
+html.th-ibm :is(.sub,.lede,.card p,.log p,.pts,.readout p,.skills dd,.role,.card h3,.modtbl td b,.opsinfo h3,.log h3){font-size:18px!important;line-height:1.5}
+html.th-ibm h2{font-size:clamp(34px,4.4vw,54px)}
+html.th-ibm section h2{font-family:'IBM 3270','IBM MDA',monospace!important}
+html.th-ibm .ascii{font:400 clamp(48px,6.4vw,92px)/1 'IBM 3270',monospace}
+html.th-ibm .nf pre{font:400 64px/1 'IBM 3270',monospace!important}
+html.th-ibm .term,html.th-ibm .out,html.th-ibm .term input,html.th-ibm .term label{font-family:'IBM MDA',monospace}

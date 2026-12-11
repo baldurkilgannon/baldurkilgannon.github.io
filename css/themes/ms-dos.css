@@ -1,0 +1,25 @@
+/* MS-DOS theme  (html.th-msdos) */
+/* ---- MS-DOS black & white ---- */
+html.th-msdos{--bg:#000;--ink:#aaaaaa;--dim:#808080;--line:#aaaaaa;--panel:#000;--surf2:#000;--cyan:#ffffff;--blue:#aaaaaa;--mono:'IBM VGA','IBM Plex Mono',monospace;--sans:'IBM VGA','IBM Plex Mono',monospace}
+html.th-msdos *{text-shadow:none!important}
+html.th-msdos body{background:#000;color:#aaaaaa;-webkit-font-smoothing:none}
+html.th-msdos body::before,html.th-msdos body::after{display:none}
+html.th-msdos .status,html.th-msdos nav.top{background:#aaaaaa;color:#000;border:0}
+html.th-msdos .status *,html.th-msdos nav.top *{color:#000}
+html.th-msdos h2{background:none;color:#fff;-webkit-background-clip:border-box;background-clip:border-box;filter:none;font:400 clamp(32px,4vw,48px)/1.1 var(--mono)!important;text-transform:uppercase}
+html.th-msdos h2 .p{opacity:.6}
+html.th-msdos .ascii,html.th-msdos .ascii span,html.th-msdos .card h3,html.th-msdos .feat h3,html.th-msdos .modtbl td b,html.th-msdos .opsinfo h3,html.th-msdos .role,html.th-msdos .readout h3{color:#fff}
+html.th-msdos .term,html.th-msdos .card,html.th-msdos .readout,html.th-msdos .contact,html.th-msdos table.modtbl,html.th-msdos .wave,html.th-msdos .fig,html.th-msdos .huepop{background:#000;border:4px double #aaaaaa;box-shadow:none;border-radius:0}
+html.th-msdos .term .bar{background:#aaaaaa;color:#000;border:0}
+html.th-msdos .term .bar *{color:#000}
+html.th-msdos .term .bar i{background:#000}
+html.th-msdos .card:hover,html.th-msdos .card:focus-visible{transform:none!important;background:#aaaaaa;border-color:#aaaaaa}
+html.th-msdos .card:hover *,html.th-msdos .card:focus-visible *{color:#000!important}
+html.th-msdos .tr,html.th-msdos .cn,html.th-msdos .crain{display:none!important}
+html.th-msdos .btn,html.th-msdos .tg,html.th-msdos .pre,html.th-msdos .chips span{background:#aaaaaa;color:#000;border:0;box-shadow:none;border-radius:0}
+html.th-msdos .btn:hover,html.th-msdos .tg:hover,html.th-msdos .pre:hover,html.th-msdos .pre.on{background:#fff;color:#000}
+html.th-msdos .tg b{color:#000}
+html.th-msdos .eyebrow::before{content:'C:\\> '}
+html.th-msdos :is(.status,nav.top ul,.out,.term form,.term input,.term label,.chips span,.tag,.readout .r,.readout .k,.legend,.log .when,.stats span,.modtbl td,.modtbl td span,.modtbl th,.skills dt,.topics,.go,.grp,.fsm,.mods small,.soc,footer,.eyebrow,.nf,.opsinfo .go,.huepop p,.tg,.pre,.btn,.bits){font-size:16px!important}
+html.th-msdos :is(.sub,.lede,.card p,.log p,.pts,.readout p,.skills dd,.role,.card h3,.modtbl td b,.opsinfo h3,.log h3){font-size:16px!important;line-height:1.5}
+html.th-msdos .term{height:470px}

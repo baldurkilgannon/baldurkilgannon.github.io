@@ -1,0 +1,70 @@
+/* System 7 / HyperCard theme  (html.th-mac) */
+html.th-mac{--bg:#c8c8c8;--ink:#000;--dim:#444;--line:#000;--panel:#fff;--surf2:#fff;--cyan:#000;--blue:#000;--sans:'FindersKeepers',Geneva,'Helvetica Neue',Arial,sans-serif;--mono:'FindersKeepers',Monaco,monospace}
+html.th-mac *{text-shadow:none!important}
+html.th-mac :is(.status,nav.top ul,.out,.term form,.term input,.term label,.chips span,.tag,.readout .r,.readout .k,.legend,.log .when,.stats span,.modtbl td,.modtbl td span,.modtbl th,.skills dt,.topics,.go,.grp,.fsm,.mods small,.soc,footer,.eyebrow,.nf,.opsinfo .go,.huepop p){font-size:21px!important;line-height:1.4}
+html.th-mac .bits{font-size:16px!important}
+html.th-mac body :is(.sub,.lede,.card p,.log p,.pts,.readout p,.skills dd){font-size:27px!important;line-height:1.3}
+html.th-mac .term{height:470px}
+html.th-mac body{background:#bdbdbd repeating-conic-gradient(#a9a9a9 0 25%,#d2d2d2 0 50%) 0 0/2px 2px;color:#000;font-family:var(--sans);font-size:21px;-webkit-font-smoothing:none}
+html.th-mac body::before,html.th-mac body::after{display:none}
+html.th-mac .status,html.th-mac nav.top{background:#fff;border-bottom:1px solid #000;color:#000;backdrop-filter:none}
+html.th-mac .status b,html.th-mac nav.top ul a,html.th-mac .brand,html.th-mac .live{color:#000}
+html.th-mac .brand,html.th-mac h2,html.th-mac .eyebrow,html.th-mac .role,html.th-mac .card h3,html.th-mac .feat h3,html.th-mac .grp,html.th-mac .opsinfo h3,html.th-mac .readout h3,html.th-mac .stats b{font-family:'ChiKareGo2',Chicago,sans-serif!important;letter-spacing:0;font-weight:400!important}
+html.th-mac h2{background:none;color:#000;filter:none;-webkit-background-clip:border-box;background-clip:border-box;font-size:48px!important;line-height:1.1}
+@media(max-width:600px){html.th-mac h2{font-size:32px!important}}
+html.th-mac .btn,html.th-mac .tg,html.th-mac .pre,html.th-mac .term .bar>span{font-size:16px!important;font-weight:400!important}
+html.th-mac h2 .p{opacity:.4}
+html.th-mac .eyebrow,html.th-mac .topics,html.th-mac .tag,html.th-mac .go,html.th-mac .card .go,html.th-mac .grp,html.th-mac .log .when,html.th-mac .skills dt,html.th-mac .readout .k,html.th-mac .legend b,html.th-mac .opsinfo .go{color:#000}
+html.th-mac .sub,html.th-mac .lede,html.th-mac .card p,html.th-mac .log p,html.th-mac .stats span,html.th-mac .modtbl td span,html.th-mac .legend{color:#333}
+html.th-mac .ascii,html.th-mac .ascii span{color:#000}
+html.th-mac .card h3,html.th-mac .feat h3,html.th-mac .modtbl td b,html.th-mac .opsinfo h3,html.th-mac .art,html.th-mac .pts{color:#000}
+html.th-mac .term,html.th-mac .card,html.th-mac .readout,html.th-mac .contact,html.th-mac table.modtbl,html.th-mac .wave,html.th-mac .huepop,html.th-mac .chips span{background:#fff;border:1px solid #000;box-shadow:2px 2px 0 #000}
+html.th-mac .fig{border:1px solid #000;box-shadow:2px 2px 0 #000;filter:invert(1) grayscale(1) contrast(1.15)}
+html.th-mac .term .bar{position:relative;justify-content:center;background:repeating-linear-gradient(#000 0 1px,#fff 1px 2px) 0 4px/100% calc(100% - 8px) no-repeat,#fff;border-bottom:1px solid #000;color:#000}
+html.th-mac .term .bar>span{background:#fff;padding:0 8px;font-family:'ChiKareGo2',Chicago,sans-serif;font-size:14px;margin:0}
+html.th-mac .term .bar i{display:none}
+html.th-mac .term .bar i:first-child{display:block;position:absolute;left:10px;width:12px;height:12px;border:1px solid #000;background:#fff;border-radius:0}
+html.th-mac .dip{position:absolute;right:8px;background:#fff;padding-left:6px}
+html.th-mac .out,html.th-mac .out .c,html.th-mac .term label,html.th-mac .term input,html.th-mac .nf dt,html.th-mac .nf pre,html.th-mac .out .d{color:#000}
+html.th-mac .term form{border-top:1px solid #000}
+html.th-mac .readout,html.th-mac .readout *{color:#000}
+html.th-mac .card:hover,html.th-mac .card:focus-visible{background:#000;border-color:#000}
+html.th-mac .card:hover *,html.th-mac .card:focus-visible *{color:#fff!important;border-color:#fff}
+html.th-mac .stats div{border-left-color:#000}
+html.th-mac .log{border-left-color:#000}
+html.th-mac .log li::before{background:#fff;border:1px solid #000;box-shadow:none}
+html.th-mac .modtbl th,html.th-mac .modtbl td{color:#000;border-color:#000}
+html.th-mac .modtbl .n{color:#000}
+html.th-mac .sd.live{background:#000;box-shadow:none}
+html.th-mac .sd.dev{border-color:#000;background:linear-gradient(90deg,transparent 50%,#000 50%)}
+html.th-mac .sd.spec{border-color:#000}
+html.th-mac .wave i{background:#000;box-shadow:none}
+html.th-mac .btn,html.th-mac .tg,html.th-mac .pre{background:#fff;color:#000;border:1px solid #000;border-radius:6px;box-shadow:none;font-family:'ChiKareGo2',Chicago,sans-serif}
+html.th-mac .btn.pri{box-shadow:0 0 0 2px #fff,0 0 0 4px #000}
+html.th-mac .btn:hover,html.th-mac .tg:hover,html.th-mac .pre:hover,html.th-mac .pre.on{background:#000;color:#fff}
+html.th-mac .tg b{color:#000}
+html.th-mac .tg:hover b{color:#fff}
+html.th-mac .fsm span,html.th-mac .bits span{color:#000;border-color:#000;background:#fff}
+html.th-mac .mods i{border-color:#000}
+html.th-mac .mods i.y{background:#000}
+html.th-mac footer,html.th-mac .soc a{color:#000}
+html.th-mac .tr rect{stroke:#000;filter:none;stroke-dasharray:4 3}
+html.th-mac .cn{border-color:#000;filter:none}
+html.th-mac .warp{background:#fff}
+/* System 7: HyperCard touches */
+html.th-mac .tr,html.th-mac .cn,html.th-mac .crain{display:none!important}
+html.th-mac .card,html.th-mac .card:hover,html.th-mac .card:focus-visible{transform:none!important;transition:none}
+html.th-mac .card:hover,html.th-mac .card:focus-visible{background:#fff;border-color:#000}
+html.th-mac .card:hover *,html.th-mac .card:focus-visible *{color:#000!important;border-color:#000}
+html.th-mac .card:active{background:#000}
+html.th-mac .card:active *{color:#fff!important}
+html.th-mac .card{border:2px solid #000;border-radius:10px;box-shadow:3px 3px 0 #000}
+html.th-mac body .card p,html.th-mac body .readout p{line-height:34px!important;background:repeating-linear-gradient(transparent 0 33px,#0000004d 33px 34px);background-position:0 -2px}
+html.th-mac section h2{padding-bottom:14px;background:repeating-conic-gradient(#000 0 25%,transparent 0 50%) left bottom/4px 4px repeat-x}
+html.th-mac .btn,html.th-mac .tg,html.th-mac .pre{border-radius:9px;box-shadow:2px 2px 0 #000}
+html.th-mac .btn:hover,html.th-mac .tg:hover,html.th-mac .pre:hover{background:#fff;color:#000}
+html.th-mac .btn:active,html.th-mac .tg:active,html.th-mac .pre:active{background:#000;color:#fff;box-shadow:none;transform:translate(2px,2px)}
+html.th-mac .hcnav{display:flex;position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:40;background:#fff;border:2px solid #000;box-shadow:3px 3px 0 #000;padding:6px;gap:6px}
+html.th-mac .term{height:520px}
+html.th-mac .ascii{font:400 64px/1.05 'ChiKareGo2',sans-serif}
+html.th-mac .nf pre{font:400 48px/1 'ChiKareGo2',sans-serif!important}

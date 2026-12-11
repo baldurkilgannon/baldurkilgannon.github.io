@@ -1,0 +1,5 @@
+/* Rules shared by several retro themes (name and terminal fonts) */
+html.th-dos .ascii,html.th-msdos .ascii{font:400 64px/1.05 'IBM VGA',monospace}
+html.th-dos .nf pre,html.th-msdos .nf pre{font:400 64px/1 'IBM VGA',monospace!important}
+html.th-dos .term,html.th-dos .out,html.th-dos .term input,html.th-dos .term label,html.th-msdos .term,html.th-msdos .out,html.th-msdos .term input,html.th-msdos .term label{font-family:'IBM VGA',monospace}
+@media(max-width:600px){html.th-mac .ascii,html.th-dos .ascii,html.th-msdos .ascii{font-size:48px}}
