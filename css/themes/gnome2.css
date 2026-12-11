@@ -1,0 +1,59 @@
+/* GNOME 2 / Clearlooks theme  (html.th-gnome) */
+html.th-gnome{--bg:#edeceb;--ink:#2e3436;--dim:#555753;--line:#a1a19d;--panel:#fff;--surf2:#fff;--cyan:#204a87;--blue:#3465a4;--sans:'DejaVu Sans','Bitstream Vera Sans',Verdana,sans-serif;--mono:'DejaVu Sans','Bitstream Vera Sans',Verdana,sans-serif;--gmono:'DejaVu Sans Mono','Bitstream Vera Sans Mono',Menlo,monospace;--gbtn:linear-gradient(#fdfdfc,#e3e1dd)}
+html.th-gnome *{text-shadow:none!important}
+html.th-gnome body{background:linear-gradient(170deg,#2c5287 0%,#4a74ab 45%,#7a9cc6 100%) fixed;color:#2e3436;font-family:var(--sans)}
+html.th-gnome body::before,html.th-gnome body::after{display:none}
+html.th-gnome .tr,html.th-gnome .cn,html.th-gnome .crain{display:none!important}
+/* top panel and menu bar */
+html.th-gnome .status,html.th-gnome nav.top{background:linear-gradient(#f6f5f3,#dcdad5);border:0;border-bottom:1px solid #9d9c9b;backdrop-filter:none}
+html.th-gnome .status *,html.th-gnome nav.top ul a,html.th-gnome .brand{color:#2e3436}
+html.th-gnome .brand{font:700 14px var(--sans)}
+html.th-gnome nav.top ul a{padding:3px 8px;border-radius:3px}
+html.th-gnome nav.top ul a:hover{background:linear-gradient(#9ebde5,#729fcf);color:#fff}
+/* desktop hero */
+html.th-gnome .ascii{font:700 clamp(40px,6vw,82px)/1.02 var(--sans);color:#fff;text-shadow:0 2px 4px #000a!important}
+html.th-gnome .role{color:#fff;font:700 18px var(--sans);text-shadow:0 1px 2px #0009!important}
+html.th-gnome .lede{color:#eef3fa;text-shadow:0 1px 2px #0009!important}
+/* windows */
+html.th-gnome :is(#projects,#ops,#music,#contact)>.wrap,html.th-gnome #log .two>div,html.th-gnome .term,html.th-gnome .huepop{position:relative;background:#edeceb;border:1px solid #6d6c69;border-radius:6px 6px 2px 2px;box-shadow:0 3px 12px #0006}
+html.th-gnome :is(#projects,#ops,#music,#contact)>.wrap,html.th-gnome #log .two>div{padding:50px clamp(16px,2vw,28px) 24px}
+html.th-gnome #log .two{gap:28px}
+html.th-gnome section .eyebrow{display:none}
+html.th-gnome section h2{position:absolute;top:0;left:0;right:0;width:auto;max-width:none;margin:0;padding:6px 12px;border-radius:5px 5px 0 0;background:linear-gradient(#9ebde5,#5c88c1);border-bottom:1px solid #3d6aa2;color:#fff;filter:none;-webkit-background-clip:border-box;background-clip:border-box;font:700 14px/1.2 var(--sans)!important;text-transform:none;letter-spacing:0;text-align:center}
+html.th-gnome section h2 .p{color:#fff;opacity:.8}
+html.th-gnome section h2::after{content:'\00d7';position:absolute;right:8px;top:5px;width:16px;height:16px;border-radius:3px;background:linear-gradient(#e8817f,#c4403d);color:#fff;font:700 12px/16px var(--sans)}
+html.th-gnome .contact{background:transparent;border:0;box-shadow:none;padding:0}
+html.th-gnome :is(.sub,.grp,.card h3,.card p,.opsinfo h3,.pts,.stats b,.stats span,.log h3,.log p,.skills dd,.modtbl td,.modtbl td b,.modtbl td span,.art){color:#2e3436}
+html.th-gnome :is(.topics,.tag,.log .when,.skills dt){color:#204a87}
+html.th-gnome :is(.go,.card .go,.opsinfo .go){color:#204a87;text-decoration:underline}
+html.th-gnome .card h3,html.th-gnome .feat h3{font:700 15px/1.3 var(--sans)}
+/* frames and lists */
+html.th-gnome .card,html.th-gnome .readout,html.th-gnome table.modtbl,html.th-gnome .wave{background:#fff;border:1px solid #a1a19d;border-radius:3px;box-shadow:none}
+html.th-gnome .card:hover,html.th-gnome .card:focus-visible{transform:none!important;background:#eef3fa;border-color:#729fcf}
+html.th-gnome .fig{border:1px solid #6d6c69;border-radius:3px;box-shadow:none}
+html.th-gnome .readout,html.th-gnome .readout *{color:#2e3436}html.th-gnome .readout h3{color:#204a87}
+html.th-gnome .modtbl th{background:linear-gradient(#fbfbfa,#e1dfdb);color:#2e3436;border-bottom:1px solid #a1a19d}
+html.th-gnome .modtbl tbody tr:nth-child(even){background:#f2f2f2}
+html.th-gnome .modtbl td{border-bottom:0}
+html.th-gnome .wave i{background:linear-gradient(#729fcf,#3465a4);box-shadow:none}
+html.th-gnome .stats div{border-left-color:#729fcf}
+html.th-gnome .log{border-left-color:#a1a19d}html.th-gnome .log li::before{background:#3465a4;box-shadow:none}
+/* GNOME Terminal */
+html.th-gnome .term .bar{background:linear-gradient(#9ebde5,#5c88c1);color:#fff;border:0;border-radius:5px 5px 0 0;justify-content:center;font:700 13px var(--sans)}
+html.th-gnome .term .bar i{background:#fff6}
+html.th-gnome .out,html.th-gnome .term form{background:#fff;color:#2e3436;margin:0 4px;font-family:var(--gmono);border:0}
+html.th-gnome .term form{margin-bottom:4px;border-top:1px solid #d3d7cf}
+html.th-gnome .out .c,html.th-gnome .term label{color:#4e9a06}html.th-gnome .out .d{color:#555753}
+html.th-gnome .term input,html.th-gnome .term label{color:#2e3436;font-family:var(--gmono)}html.th-gnome .term label{color:#4e9a06}
+html.th-gnome .nf dt{color:#204a87}html.th-gnome .nf pre{color:#3465a4}
+/* buttons */
+html.th-gnome .btn,html.th-gnome .tg,html.th-gnome .pre,html.th-gnome .chips span{background:var(--gbtn);color:#2e3436;border:1px solid #8b8a87;border-radius:4px;box-shadow:inset 0 1px #fff;font:13px var(--sans)}
+html.th-gnome .btn:hover,html.th-gnome .tg:hover,html.th-gnome .pre:hover{background:linear-gradient(#fff,#eeedeb);color:#2e3436}
+html.th-gnome .btn.pri,html.th-gnome .pre.on{background:linear-gradient(#9ebde5,#5c88c1);color:#fff;border-color:#3d6aa2}
+html.th-gnome .tg b{color:#204a87}
+html.th-gnome .btn:active,html.th-gnome .tg:active,html.th-gnome .pre:active{background:linear-gradient(#d3d1cc,#e8e7e4)}
+html.th-gnome .fsm span,html.th-gnome .bits span{color:#2e3436;border-color:#a1a19d;background:#fff}
+html.th-gnome footer,html.th-gnome footer a,html.th-gnome .soc a{color:#fff}
+html.th-gnome .sd.live{background:#4e9a06;box-shadow:none}html.th-gnome .sd.dev{border-color:#c4a000;background:linear-gradient(90deg,transparent 50%,#c4a000 50%)}html.th-gnome .sd.spec{border-color:#888a85}
+html.th-gnome .nf pre{font:700 56px/1 var(--sans)!important}
+html.th-gnome .huepop{position:absolute}

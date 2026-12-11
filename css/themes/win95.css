@@ -1,0 +1,62 @@
+/* Windows 95 theme  (html.th-win95) */
+html.th-win95{--bg:#008080;--ink:#000;--dim:#404040;--line:#808080;--panel:#c0c0c0;--surf2:#c0c0c0;--cyan:#000080;--blue:#000080;--sans:'W95FA',Tahoma,'MS Sans Serif',Arial,sans-serif;--mono:'W95FA',Tahoma,'MS Sans Serif',Arial,sans-serif;--w95-up:#fff #000 #000 #fff;--w95-dn:#808080 #fff #fff #808080}
+html.th-win95 *{text-shadow:none!important}
+html.th-win95 body{background:#008080;color:#000;font-family:var(--sans);-webkit-font-smoothing:none}
+html.th-win95 body::before,html.th-win95 body::after{display:none}
+html.th-win95 .tr,html.th-win95 .cn,html.th-win95 .crain{display:none!important}
+/* taskbar-style top bars */
+html.th-win95 .status,html.th-win95 nav.top{background:#c0c0c0;border:0;border-bottom:2px solid #808080;box-shadow:inset 0 1px #fff;backdrop-filter:none}
+html.th-win95 .status *,html.th-win95 nav.top ul a,html.th-win95 .brand{color:#000}
+html.th-win95 nav.top ul a:hover{background:#000080;color:#fff}
+html.th-win95 .brand{font:700 14px var(--sans)}
+/* desktop hero */
+html.th-win95 .ascii{font:400 64px/1.05 var(--sans);color:#fff;text-shadow:2px 2px 0 #000!important}
+html.th-win95 .role{color:#fff;font:700 18px var(--sans)}
+html.th-win95 .lede{color:#e6ffff}
+/* raised and sunken bevels */
+html.th-win95 :is(#projects,#ops,#music,#contact)>.wrap,html.th-win95 #log .two>div,html.th-win95 .term,html.th-win95 .huepop,html.th-win95 .card,html.th-win95 .btn,html.th-win95 .tg,html.th-win95 .pre,html.th-win95 .chips span{background:#c0c0c0;border:2px solid;border-color:var(--w95-up);box-shadow:inset -1px -1px #808080,inset 1px 1px #dfdfdf;border-radius:0}
+html.th-win95 .fig,html.th-win95 .readout,html.th-win95 table.modtbl,html.th-win95 .wave{border:2px solid;border-color:var(--w95-dn);box-shadow:inset 1px 1px #000,inset -1px -1px #dfdfdf;border-radius:0}
+/* sections as windows with a title bar */
+html.th-win95 :is(#projects,#ops,#music,#contact)>.wrap,html.th-win95 #log .two>div{position:relative;padding:52px clamp(16px,2vw,28px) 24px}
+html.th-win95 #log .two{gap:28px}
+html.th-win95 section .eyebrow{display:none}
+html.th-win95 section h2{position:absolute;top:3px;left:3px;right:3px;width:auto;max-width:none;margin:0;padding:5px 30px 5px 8px;background:linear-gradient(90deg,#000080,#1084d0);color:#fff;filter:none;-webkit-background-clip:border-box;background-clip:border-box;font:700 14px/1.2 var(--sans)!important;text-transform:none;letter-spacing:0}
+html.th-win95 section h2 .p{color:#fff;opacity:.75}
+html.th-win95 section h2::after{content:'\00d7';position:absolute;right:4px;top:3px;width:18px;height:16px;background:#c0c0c0;color:#000;border:1px solid;border-color:var(--w95-up);font:700 13px/13px var(--sans);text-align:center}
+html.th-win95 .contact{background:transparent;border:0;box-shadow:none;padding:0}
+html.th-win95 :is(.sub,.topics,.grp,.tag,.card h3,.card p,.opsinfo h3,.pts,.stats b,.stats span,.log h3,.log p,.log .when,.skills dt,.skills dd,.modtbl td,.modtbl td b,.modtbl td span,.art){color:#000}
+html.th-win95 :is(.topics,.tag,.log .when,.skills dt){color:#000080}
+html.th-win95 :is(.go,.card .go,.opsinfo .go){color:#000080;text-decoration:underline}
+html.th-win95 .card h3,html.th-win95 .feat h3{font:700 15px/1.3 var(--sans)}
+html.th-win95 .card:hover,html.th-win95 .card:focus-visible{transform:none!important;background:#c0c0c0}
+html.th-win95 .card:active{border-color:var(--w95-dn);box-shadow:inset 1px 1px #000}
+html.th-win95 .stats div{border-left:0}
+html.th-win95 .log{border-left-color:#808080}html.th-win95 .log li::before{background:#000080;box-shadow:none;border-radius:0}
+/* MS-DOS Prompt window */
+html.th-win95 .term .bar{background:linear-gradient(90deg,#000080,#1084d0);color:#fff;border:0;margin:2px 2px 0;font:700 13px var(--sans)}
+html.th-win95 .term .bar i{display:none}
+html.th-win95 .out,html.th-win95 .term form{background:#000;margin:0 2px;color:#c0c0c0;font-family:'IBM VGA',monospace;border:0}
+html.th-win95 .term form{margin-bottom:2px}
+html.th-win95 .out .c,html.th-win95 .out .d,html.th-win95 .term label,html.th-win95 .term input,html.th-win95 .nf dt,html.th-win95 .nf pre{color:#c0c0c0}
+html.th-win95 .term label,html.th-win95 .term input{font-family:'IBM VGA',monospace}
+/* sunken content */
+html.th-win95 .readout{background:#fff}html.th-win95 .readout,html.th-win95 .readout *{color:#000}html.th-win95 .readout h3{color:#000080}
+html.th-win95 table.modtbl{background:#fff}
+html.th-win95 .modtbl th{background:#c0c0c0;color:#000;border:1px solid;border-color:var(--w95-up)}
+html.th-win95 .modtbl td{border-bottom:1px solid #dfdfdf}
+html.th-win95 .wave{background:#fff}html.th-win95 .wave i{background:#000080;box-shadow:none}
+/* buttons */
+html.th-win95 .btn,html.th-win95 .tg,html.th-win95 .pre,html.th-win95 .chips span{color:#000;font:13px var(--sans)}
+html.th-win95 .btn.pri{outline:1px solid #000;font-weight:700}
+html.th-win95 .tg b{color:#000}
+html.th-win95 .btn:active,html.th-win95 .tg:active,html.th-win95 .pre:active,html.th-win95 .pre.on{border-color:var(--w95-dn);box-shadow:inset 1px 1px #000;background:#c0c0c0;color:#000}
+html.th-win95 .fsm span,html.th-win95 .bits span{color:#000;border-color:#808080;background:#fff}
+html.th-win95 footer,html.th-win95 footer a,html.th-win95 .soc a{color:#fff}
+html.th-win95 .sd.live{background:#000080;box-shadow:none}html.th-win95 .sd.dev{border-color:#000080;background:linear-gradient(90deg,transparent 50%,#000080 50%)}html.th-win95 .sd.spec{border-color:#000080}
+html.th-win95 .nf pre{font:700 56px/1 'IBM VGA',monospace!important}
+html.th-win95 .huepop{position:absolute}
+html.th-win95 :is(.status,nav.top ul,.out,.term form,.term input,.term label,.chips span,.tag,.readout .r,.readout .k,.legend,.log .when,.stats span,.modtbl td,.modtbl td span,.modtbl th,.skills dt,.topics,.go,.grp,.fsm,.mods small,.soc,footer,.eyebrow,.opsinfo .go,.huepop p,.tg,.pre,.btn){font-size:16px!important;font-weight:400}
+html.th-win95 body :is(.sub,.lede,.card p,.log p,.pts,.readout p,.skills dd,.role,.card h3,.modtbl td b,.opsinfo h3,.log h3,.brand,section h2){font-size:16px!important;line-height:1.4}
+html.th-win95 :is(.card h3,.log h3,.brand,section h2,.role,.btn.pri,.modtbl td b,.opsinfo h3){font-weight:700!important}
+html.th-win95 .term label,html.th-win95 .term input,html.th-win95 .out{font-size:16px!important}
+@media(max-width:600px){html.th-win95 .ascii{font-size:32px}}

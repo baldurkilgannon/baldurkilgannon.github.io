@@ -15,6 +15,8 @@
 <link rel="stylesheet" href="css/themes/terminal.css">
 <link rel="stylesheet" href="css/themes/ibm-green.css">
 <link rel="stylesheet" href="css/themes/dec-amber.css">
+<link rel="stylesheet" href="css/themes/win95.css">
+<link rel="stylesheet" href="css/themes/gnome2.css">
 <link rel="stylesheet" href="css/themes/shared.css">
 </head>
 <body>
@@ -22,17 +24,17 @@
   <span class="live"><i></i>Open to undergraduate research</span>
   <span>Texas State University · Electrical Engineering</span>
   <span>San Marcos, TX · <b id="clock">--:--</b> CT</span>
-  <span class="tgs" role="group" aria-label="Display options"><button class="tg" id="tgMotion" type="button" aria-pressed="true">Star motion <b>on</b></button><button class="tg" id="tgScan" type="button" aria-pressed="true">Scanlines <b>on</b></button><button class="tg" id="dgBtn" type="button">Degauss</button><span class="huew"><button class="tg" id="hueBtn" type="button" aria-expanded="false" aria-controls="huePop">Color <i class="sw8" id="hueSw"></i></button><div class="huepop" id="huePop" hidden><svg id="wheel" viewBox="0 0 200 200" role="group" aria-label="8-bit color wheel"></svg><p>8-bit palette · 3-3-2 RGB</p><div class="presets"><button type="button" class="pre" data-p="mac">System 7</button><button type="button" class="pre" data-p="dos">Linux tty</button><button type="button" class="pre" data-p="green">IBM Green</button><button type="button" class="pre" data-p="amber">DEC Amber</button><button type="button" class="pre" data-p="msdos">MS-DOS</button><button type="button" class="pre" data-p="modern">Modern</button></div></div></span></span>
+  <span class="tgs" role="group" aria-label="Display options"><button class="tg" id="tgMotion" type="button" aria-pressed="true">Star motion <b>on</b></button><button class="tg" id="tgScan" type="button" aria-pressed="true">Scanlines <b>on</b></button><button class="tg" id="dgBtn" type="button">Degauss</button><span class="huew"><button class="tg" id="hueBtn" type="button" aria-expanded="false" aria-controls="huePop">Color <i class="sw8" id="hueSw"></i></button><div class="huepop" id="huePop" hidden><svg id="wheel" viewBox="0 0 200 200" role="group" aria-label="8-bit color wheel"></svg><p>8-bit palette · 3-3-2 RGB</p><div class="presets"><button type="button" class="pre" data-p="mac">System 7</button><button type="button" class="pre" data-p="dos">Linux tty</button><button type="button" class="pre" data-p="green">IBM Green</button><button type="button" class="pre" data-p="amber">DEC Amber</button><button type="button" class="pre" data-p="msdos">MS-DOS</button><button type="button" class="pre" data-p="win95">Windows 95</button><button type="button" class="pre" data-p="gnome">GNOME 2</button><button type="button" class="pre" data-p="modern">Vibe Code</button></div></div></span></span>
 </div></div>
 
 <nav class="top band"><div class="wrap">
-  <a class="brand" href="#top">RANDALL<i>_</i></a>
+  <a class="brand" href="#top"><span class="swp" data-a="RANDALL" data-b="BALDUR">RANDALL</span><i>_</i></a>
   <ul><li><a href="#projects">~/projects</a></li><li><a href="#lab">~/lab</a></li><li><a href="#ops">~/ops</a></li><li><a href="#music">~/music</a></li><li><a href="#log">~/log</a></li><li><a href="#contact">~/contact</a></li></ul>
 </div></nav>
 
 <header class="band" id="top"><div class="wrap hero">
   <div>
-<h1 class="ascii" id="nameH"><span class="nmT"><span class="ln">RANDALL</span><span class="ln">NEWSOM</span></span><pre class="nmA" aria-hidden="true">██████╗  █████╗ ███╗   ██╗██████╗  █████╗ ██╗     ██╗
+<h1 class="ascii" id="nameH"><span class="nmT"><span class="ln swp" data-a="RANDALL" data-b="BALDUR">RANDALL</span><span class="ln swp" data-a="NEWSOM" data-b="KILGANNON">NEWSOM</span></span><pre class="nmA" aria-hidden="true">██████╗  █████╗ ███╗   ██╗██████╗  █████╗ ██╗     ██╗
 ██╔══██╗██╔══██╗████╗  ██║██╔══██╗██╔══██╗██║     ██║
 ██████╔╝███████║██╔██╗ ██║██║  ██║███████║██║     ██║
 ██╔══██╗██╔══██║██║╚██╗██║██║  ██║██╔══██║██║     ██║
@@ -50,9 +52,9 @@
     <div class="chips"><span>OPNsense</span><span>RouterOS</span><span>Proxmox</span><span>ZFS</span><span>Docker</span><span>iperf3</span><span>Verilog</span><span>C++</span><span>Python</span></div>
   </div>
   <div class="term" aria-label="Interactive terminal">
-    <div class="bar"><i></i><i></i><i></i><span><span class="who">randall_newsom@txst</span>: ~</span><button class="dip" id="dip" type="button" aria-pressed="false" aria-label="Switch identity" title="Switch identity"><span class="dk"><span class="dn"></span></span><small>ID</small></button></div>
+    <div class="bar"><i></i><i></i><i></i><span><span class="unixp"><span class="who">randall_newsom@txst</span>: ~</span><span class="dosp dos-title">MS-DOS Prompt</span></span><button class="dip" id="dip" type="button" aria-pressed="false" aria-label="Switch identity" title="Switch identity"><span class="dk"><span class="dn"></span></span><small>ID</small></button></div>
     <div class="out" id="out" aria-live="polite"></div>
-    <form id="cli"><label for="cmd"><span class="who">randall_newsom@txst</span>:~$</label><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Command" placeholder="help"></form>
+    <form id="cli"><label for="cmd"><span class="unixp"><span class="who">randall_newsom@txst</span>:~$</span><span class="dosp">C:\HOME\<span class="swp" data-a="RANDALL" data-b="BALDUR">RANDALL</span>&gt;</span></label><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Command" placeholder="help"></form>
   </div>
 </div></header>
 
@@ -138,12 +140,12 @@
   <div class="cright"><div class="btns"><a class="btn pri" href="mailto:randall.newsom@txstate.edu">randall.newsom@txstate.edu</a><a class="btn" href="mailto:randall.wade.newsom@gmail.com">randall.wade.newsom@gmail.com</a><a class="btn" href="https://github.com/baldurkilgannon">[GITHUB]</a></div></div>
 </div></section>
 
-<footer class="band"><div class="wrap"><span>© 2026 Randall Newsom<small class="credit">IBM VGA and MDA fonts from the <a href="https://int10h.org/oldschool-pc-fonts/">Ultimate Oldschool PC Font Pack</a> by VileR (CC BY-SA 4.0). <a href="https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3780">ChiKareGo2</a> and <a href="https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3809">FindersKeepers</a> fonts by Giles Booth (CC BY). <a href="https://github.com/svofski/glasstty">Glass TTY VT220</a> by Viacheslav Slavinsky (Unlicense). <a href="https://github.com/rbanffy/3270font">IBM 3270</a> font by Ricardo Banffy and the 3270font authors (BSD 3-Clause).</small></span><nav class="soc" aria-label="Elsewhere"><a href="https://github.com/baldurkilgannon">[GITHUB]</a><a href="https://open.spotify.com/artist/5SIClWB443N71we0mCovqY">[SPOTIFY]</a><a href="https://soundcloud.com/failinglight">[SOUNDCLOUD]</a><a href="https://www.youtube.com/@baldurkilgannon">[YOUTUBE]</a></nav></div></footer>
+<footer class="band"><div class="wrap"><span>© 2026 Randall Newsom<small class="credit">IBM VGA and MDA fonts from the <a href="https://int10h.org/oldschool-pc-fonts/">Ultimate Oldschool PC Font Pack</a> by VileR (CC BY-SA 4.0). <a href="https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3780">ChiKareGo2</a> and <a href="https://www.pentacom.jp/pentacom/bitfontmaker2/gallery/?id=3809">FindersKeepers</a> fonts by Giles Booth (CC BY). <a href="https://github.com/svofski/glasstty">Glass TTY VT220</a> by Viacheslav Slavinsky (Unlicense). <a href="https://github.com/rbanffy/3270font">IBM 3270</a> font by Ricardo Banffy and the 3270font authors (BSD 3-Clause). <a href="https://fontsarena.com/">W95FA</a> from FontsArena (SIL OFL). <a href="https://dejavu-fonts.github.io/">DejaVu</a> fonts (Bitstream Vera license).</small></span><nav class="soc" aria-label="Elsewhere"><a href="https://github.com/baldurkilgannon">[GITHUB]</a><a href="https://open.spotify.com/artist/5SIClWB443N71we0mCovqY">[SPOTIFY]</a><a href="https://soundcloud.com/failinglight">[SOUNDCLOUD]</a><a href="https://www.youtube.com/@baldurkilgannon">[YOUTUBE]</a></nav></div></footer>
 
 <nav class="hcnav" aria-label="Card navigation"><button type="button" data-d="-1" aria-label="Previous card">&#9664;</button><button type="button" data-d="0" aria-label="Home card">&#8962;</button><button type="button" data-d="1" aria-label="Next card">&#9654;</button></nav>
 <div class="scan" aria-hidden="true"></div>
 <div class="warp" id="warp" aria-hidden="true"></div>
-<template id="nfTpl"><div class="nf"><pre aria-hidden="true">RN</pre><dl><span class="hd"><span class="who">randall_newsom@txst</span></span><span class="rule">------------</span><dt>program</dt><dd>B.S. Electrical Engineering</dd><dt>focus</dt><dd>computer eng · networks</dd><dt>honors</dt><dd>IEEE-HKN</dd><dt>lab</dt><dd>11 VLANs · 6 VMs · 10G core</dd><dt>langs</dt><dd>Verilog, C++, Python, Bash</dd><dt>prior</dt><dd>Trust &amp; Safety ops manager</dd><dt>status</dt><dd>open to undergrad research</dd><span class="sw"><i style="background:#050a1c"></i><i style="background:#1d2f63"></i><i style="background:#1f5fff"></i><i style="background:#3d8bff"></i><i style="background:#6fe3ff"></i><i style="background:#d6e4ff"></i><i style="background:#fff"></i></span></dl></div></template>
+<template id="nfTpl"><div class="nf"><pre class="swp" data-a="RN" data-b="BK" aria-hidden="true">RN</pre><dl><span class="hd"><span class="who">randall_newsom@txst</span></span><span class="rule">------------</span><dt>program</dt><dd>B.S. Electrical Engineering</dd><dt>focus</dt><dd>computer eng · networks</dd><dt>honors</dt><dd>IEEE-HKN</dd><dt>lab</dt><dd>11 VLANs · 6 VMs · 10G core</dd><dt>langs</dt><dd>Verilog, C++, Python, Bash</dd><dt>prior</dt><dd>Trust &amp; Safety ops manager</dd><dt>status</dt><dd>open to undergrad research</dd><span class="sw"><i style="background:#050a1c"></i><i style="background:#1d2f63"></i><i style="background:#1f5fff"></i><i style="background:#3d8bff"></i><i style="background:#6fe3ff"></i><i style="background:#d6e4ff"></i><i style="background:#fff"></i></span></dl></div></template>
 <script src="js/core.js"></script>
 <script src="js/content.js"></script>
 <script src="js/starmap.js"></script>

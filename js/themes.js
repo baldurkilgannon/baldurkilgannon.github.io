@@ -9,10 +9,10 @@
  html+=`<g class="seg" data-h="reset" tabindex="0" role="button" aria-label="Reset to default blue"><path d="M100 52a48 48 0 1 1 0 96a48 48 0 1 1 0-96Z" fill="#0b1634" stroke="#1d2f63" stroke-width="1.5"/><text x="100" y="104" text-anchor="middle" font-size="13" font-family="Space Mono,monospace" fill="#d6e4ff">RESET</text></g>`;
  wheel.innerHTML=html;
  const store2={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
- const PRE={mac:'grayscale(1)',amber:'grayscale(1) sepia(1) saturate(5) hue-rotate(-12deg) brightness(1.1)',green:'grayscale(1) sepia(1) saturate(6) hue-rotate(72deg) brightness(1.05)',dos:'',msdos:'grayscale(1)'};
- const PSW={mac:'#b6b6b6',amber:'#ffb000',green:'#33ff66',dos:'#55ff55',msdos:'#aaaaaa'};
+ const PRE={mac:'grayscale(1)',amber:'grayscale(1) sepia(1) saturate(5) hue-rotate(-12deg) brightness(1.1)',green:'grayscale(1) sepia(1) saturate(6) hue-rotate(72deg) brightness(1.05)',dos:'',msdos:'grayscale(1)',win95:'',gnome:''};
+ const PSW={mac:'#b6b6b6',amber:'#ffb000',green:'#33ff66',dos:'#55ff55',msdos:'#aaaaaa',win95:'#008080',gnome:'#729fcf'};
  const apply=v=>{let f='',d=0;if(v!=null&&v in PRE)f=PRE[v];else if(v!=null){d=((v-BASE)%360+360)%360;f=d?`hue-rotate(${d}deg)`:''}
-  root.style.filter=f;root.style.setProperty('--hr',d+'deg');root.classList.toggle('preset',v!=null&&v in PRE);root.classList.toggle('th-mac',v==='mac');root.classList.toggle('th-dos',v==='dos');root.classList.toggle('th-msdos',v==='msdos');root.classList.toggle('th-ibm',v==='green');root.classList.toggle('th-dec',v==='amber');root.classList.toggle('th-term',v==='green'||v==='amber');
+  root.style.filter=f;root.style.setProperty('--hr',d+'deg');root.classList.toggle('preset',v!=null&&v in PRE);root.classList.toggle('th-mac',v==='mac');root.classList.toggle('th-dos',v==='dos');root.classList.toggle('th-msdos',v==='msdos');root.classList.toggle('dosterm',v==='msdos'||v==='win95');root.classList.toggle('th-win95',v==='win95');root.classList.toggle('th-gnome',v==='gnome');root.classList.toggle('th-ibm',v==='green');root.classList.toggle('th-dec',v==='amber');root.classList.toggle('th-term',v==='green'||v==='amber');
   sw.style.background=(v!=null&&v in PRE)?PSW[v]:v==null?'#3d8bff':c8(v);
   wheel.querySelectorAll('.seg').forEach(g=>g.classList.toggle('on',String(v)===g.dataset.h));
   pop.querySelectorAll('.pre').forEach(b=>{const on=b.dataset.p===v||(b.dataset.p==='modern'&&v==null);b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on))})};

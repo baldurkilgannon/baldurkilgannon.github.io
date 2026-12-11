@@ -262,3 +262,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 @media(max-width:860px){.hero,.labgrid,.feat,.two,.contact{grid-template-columns:minmax(0,1fr)}.term{height:320px}}
 @media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}.fig{min-height:380px}nav.top ul{gap:4px 12px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){.brand i,.live i,body::before,body::after{animation:none}html{scroll-behavior:auto}}
+.dosp{display:none}
+html.dosterm .unixp{display:none}
+html.dosterm .dosp{display:inline}
+html.th-msdos .dos-title{display:none}
+html.th-msdos .term .bar>span::before{content:'C:\\COMMAND.COM'}

@@ -3,7 +3,7 @@ const RAIN='アイウエオカキクケコサシスセソタチツテト01234567
 if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.card').forEach(card=>{
  let timer=0,raf=0,cv=null;
  const stop=()=>{clearTimeout(timer);cancelAnimationFrame(raf);if(cv){const c=cv;c.classList.remove('on');setTimeout(()=>c.remove(),600);cv=null}};
- const start=()=>{if(!mOn||cv||/th-(mac|dos|msdos|term)/.test(root.className))return;cv=document.createElement('canvas');cv.className='crain';cv.setAttribute('aria-hidden','true');card.prepend(cv);
+ const start=()=>{if(!mOn||cv||/th-(mac|dos|msdos|term|win95|gnome)/.test(root.className))return;cv=document.createElement('canvas');cv.className='crain';cv.setAttribute('aria-hidden','true');card.prepend(cv);
   const W=cv.width=card.clientWidth,H=cv.height=card.clientHeight,ctx=cv.getContext('2d'),fs=12,drops=Array.from({length:Math.ceil(W/fs)},()=>-Math.random()*H/fs);
   ctx.font=`${fs}px 'JetBrains Mono',ui-monospace,monospace`;requestAnimationFrame(()=>cv&&cv.classList.add('on'));let last=0;
   const step=t=>{if(!cv)return;if(t-last>55){last=t;ctx.globalCompositeOperation='destination-out';ctx.fillStyle='rgba(0,0,0,.14)';ctx.fillRect(0,0,W,H);ctx.globalCompositeOperation='source-over';
