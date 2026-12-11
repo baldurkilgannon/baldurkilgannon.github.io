@@ -166,7 +166,7 @@ const back=document.getElementById('back');
 const out=document.createElement('div');out.className='outfade';out.setAttribute('aria-hidden','true');document.body.appendChild(out);
 document.querySelectorAll('a[href="index.html"]').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
  try{sessionStorage.setItem('dm-return','1')}catch(err){}
- const go=()=>{if(history.length>1&&document.referrer)history.back();else location.href='index.html'};
+ const go=()=>{location.href='index.html#glx'};
  if(still){go();return}document.body.style.transformOrigin=`50% ${scrollY+innerHeight/2}px`;document.documentElement.classList.add('crtoff');setTimeout(()=>{out.classList.add('on');go()},640)}));
 addEventListener('pageshow',ev=>{if(ev.persisted){out.classList.remove('on');document.documentElement.classList.remove('crtoff');document.body.style.transformOrigin=''}});
 
