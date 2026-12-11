@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Observatory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-to-occasion: a lab notebook dressed as an old observatory instrument
+   IDEA a brass astrolabe: the network as a celestial instrument, firewall at the hub, switches on the rete, VMs on the outer ring, VLAN numbers engraved on the rim
+   PICTURE the astrolabe network chart, large, with a slowly sweeping alidade
+   COLOUR near-black green #060a06, panel #0d120d, brass #c9a84c, verdigris green #7aba7a, parchment ink #e8e2cc
+   TYPE Cinzel for display + Cormorant Garamond for text
+   LAYOUT laptop: title, sigil and intro left, astrolabe right; then principles, naming, zones, case studies. phone: title, astrolabe, then text */
+:root{color-scheme:dark;--bg:#060a06;--bg2:#0d120d;--line:#2a3a22;--brass:#c9a84c;--brass2:#8a6e2a;--green:#7aba7a;--deep:#2a7a2a;--ink:#e8e2cc;--dim:#a4ab95}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:transparent;color:var(--ink);font:19px/1.6 'Cormorant Garamond',Georgia,serif;overflow-x:clip}
+a{color:var(--brass)}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-block:14px;font:500 14px 'Cinzel',serif;letter-spacing:.08em}
+.top a{text-decoration:none;color:var(--dim)}.top a:hover{color:var(--brass)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sigil{width:88px;height:88px;display:block;margin-bottom:18px}
+h1{font:700 clamp(38px,6vw,68px)/1.05 'Cinzel',serif;margin:0 0 14px;color:var(--brass);text-shadow:0 0 24px #c9a84c40}
+.lede{font-size:clamp(20px,2vw,23px);margin:0 0 14px}
+.note{color:var(--dim);margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:12px;margin-top:24px}
+.facts div{border-top:1px solid var(--brass2);padding-top:8px}
+.facts b{display:block;font:700 26px 'Cinzel',serif;color:var(--green)}
+.facts span{font-size:16px;color:var(--dim)}
+.astro{position:relative;width:100%;aspect-ratio:1}
+.astro svg{width:100%;height:100%;display:block}
+.astro text{font-family:'Cinzel',serif}
+.alidade{transform-origin:300px 300px;animation:sweep 60s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+h2{font:700 clamp(24px,3vw,34px)/1.15 'Cinzel',serif;color:var(--brass);margin:0 0 6px}
+.sub{color:var(--dim);margin:0 0 24px;max-width:62ch}
+.card{position:relative;background:var(--bg2);border:1px solid var(--line);padding:22px}
+.card::before,.card::after{content:'';position:absolute;width:16px;height:16px;border:2px solid var(--brass)}
+.card::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.card::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.card h3{font:700 18px/1.3 'Cinzel',serif;margin:0 0 6px;color:var(--ink)}
+.card p{margin:0;color:var(--dim)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.names dt{font:700 16px 'Cinzel',serif;color:var(--green);margin-top:12px}
+.names dd{margin:2px 0 0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:18px}
+th{text-align:left;font:500 13px 'Cinzel',serif;letter-spacing:.08em;color:var(--brass);border-bottom:1px solid var(--brass2);padding:8px 10px}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.v{font:700 16px 'Cinzel',serif;color:var(--green);white-space:nowrap}
+.go{display:inline-block;margin-top:10px;font:700 13px 'Cinzel',serif;letter-spacing:.08em;color:var(--brass);text-decoration:none}
+footer{border-top:1px solid var(--line);color:var(--dim);font:500 13px 'Cinzel',serif;letter-spacing:.06em}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+html{background:var(--bg)}
+body{transform-origin:50% 0;animation:crtOn 1.25s cubic-bezier(.2,.6,.3,1) backwards}
+@keyframes crtOn{
+0%{transform:translateY(calc(50vh - 1px)) scale(.08,.002);filter:brightness(8) saturate(0)}
+14%{transform:translateY(calc(50vh - 1px)) scale(1,.002);filter:brightness(10) saturate(0)}
+30%{transform:translateY(0) scale(1,1);filter:brightness(3.5) contrast(1.6) saturate(.2) blur(1px)}
+44%{filter:brightness(1.9) contrast(1.3) saturate(.5)}
+56%{filter:brightness(.7) saturate(.8)}
+64%{filter:brightness(1.35)}
+74%{filter:brightness(.92)}
+100%{transform:none;filter:none}}
+@keyframes fade{to{opacity:0;visibility:hidden}}
+.outfade{position:fixed;inset:0;z-index:30;background:#000;pointer-events:none;opacity:0;visibility:hidden}
+.outfade.on{visibility:visible;animation:toBlk .45s ease forwards}
+@keyframes toBlk{to{opacity:1}}
+html.crtoff body{animation:crtOff .62s cubic-bezier(.5,0,.7,.4) forwards}
+@keyframes crtOff{0%{transform:none;filter:none}35%{transform:scale(1,.004);filter:brightness(4) saturate(0)}70%{transform:scale(.06,.004);filter:brightness(9) saturate(0)}88%{transform:scale(.004,.004);filter:brightness(10);opacity:1}100%{transform:scale(0,0);opacity:0}}
+html.still body{animation:none}html.still .alidade{animation:none}
+body{font-variant-ligatures:common-ligatures discretionary-ligatures;font-feature-settings:"onum" 1}
+.card{background:linear-gradient(180deg,#10160f,#0b100b)}
+.vig{position:fixed;inset:0;z-index:16;pointer-events:none;background:radial-gradient(ellipse 115% 90% at 50% 45%,transparent 48%,#0000004d 70%,#000000c2 100%);box-shadow:inset 0 0 120px #000000a6}
+html.novig .vig{display:none}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{font:500 12px 'Cinzel',serif;letter-spacing:.08em;color:var(--dim);background:transparent;border:1px solid var(--line);padding:4px 10px;min-height:30px}
+.opt b{color:var(--brass);font-weight:700}.opt[aria-pressed=false] b{color:var(--dim)}
+.opt:hover,.opt:focus-visible{border-color:var(--brass);color:var(--ink)}
+@media(max-width:860px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.astro{max-width:560px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){body{animation:none}.alidade{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="orrery">
+  <circle cx="50" cy="50" r="46" fill="none" stroke="#c9a84c" stroke-width="2"/>
+  <circle cx="50" cy="50" r="40" fill="none" stroke="#8a6e2a" stroke-width="1" stroke-dasharray="1 3"/>
+  <ellipse cx="50" cy="50" rx="34" ry="12" fill="none" stroke="#7aba7a" stroke-width="1.2" transform="rotate(-25 50 50)"/>
+  <ellipse cx="50" cy="50" rx="24" ry="24" fill="none" stroke="#8a6e2a" stroke-width="1"/>
+  <line x1="50" y1="4" x2="50" y2="96" stroke="#8a6e2a" stroke-width="1"/>
+  <line x1="4" y1="50" x2="96" y2="50" stroke="#8a6e2a" stroke-width="1"/>
+  <circle cx="50" cy="50" r="7" fill="#c9a84c"/>
+  <circle cx="50" cy="50" r="3" fill="#060a06"/>
+  <circle cx="81" cy="36" r="4" fill="#7aba7a"/>
+  <circle cx="33" cy="29" r="3" fill="#c9a84c"/>
+  <circle cx="26" cy="68" r="2.5" fill="#7aba7a"/>
+</g></defs></svg>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="vig" aria-hidden="true"></div>
+
+<nav class="band top"><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;width:100%;flex-wrap:wrap;gap:10px">
+  <a href="index.html" id="back">← Return to the portfolio</a>
+  <span class="opts" role="group" aria-label="Display options"><button class="opt" id="optVig" type="button" aria-pressed="true">Vignette <b>on</b></button></span>
+</div></nav>
+
+<header class="band"><div class="wrap hero">
+  <div>
+    <svg class="sigil" viewBox="0 0 100 100" aria-hidden="true"><use href="#orrery"/></svg>
+    <h1>The Observatory</h1>
+    <p class="lede">A self-hosted homelab built like an instrument: every zone on its own VLAN, every rule named, every change staged, snapshotted and written down.</p>
+    <p class="note">The firewall sits at the hub. Switches ride the inner ring, one virtual machine per security zone rides the outer one, and the rim carries the VLAN numbers.</p>
+    <div class="facts"><div><b>11</b><span>VLANs</span></div><div><b>6</b><span>zone VMs</span></div><div><b>10G</b><span>fiber core</span></div><div><b>4</b><span>case studies</span></div></div>
+  </div>
+  <div class="astro" id="astro" role="img" aria-label="Astrolabe diagram of the network: firewall Galatea at the center, switches CRS309, CRS326, the wAP ax access point and the hypervisor Gaia on the inner ring, and six VMs on the outer ring, each with its VLAN number."></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Principles</h2>
+  <p class="sub">The rules the whole lab is built and changed by.</p>
+  <div class="grid3">
+    <div class="card"><h3>Segment first</h3><p>Every class of device gets its own VLAN. The firewall routes between them with default deny.</p></div>
+    <div class="card"><h3>Name everything</h3><p>Firewall rules point at named aliases, never raw addresses, so the policy reads like a sentence.</p></div>
+    <div class="card"><h3>Stage, snapshot, document</h3><p>Changes are staged and verified before cutover, snapshotted before they land, and written up after.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap grid2">
+  <div>
+    <h2>Zones</h2>
+    <p class="sub">What lives on each outer-ring body.</p>
+    <div class="scroll"><table><thead><tr><th>VLAN</th><th>Host</th><th>Role</th></tr></thead><tbody id="zones"></tbody></table></div>
+  </div>
+  <div>
+    <h2>Naming</h2>
+    <p class="sub">Three families of names, one per layer.</p>
+    <dl class="names">
+      <dt>Titans and figures of myth</dt><dd>Physical hardware: Galatea the firewall, Gaia the hypervisor.</dd>
+      <dt>DHARMA Initiative stations</dt><dd>Virtual machines: Orchid, Temple, Hydra, Tempest, Flame, Arrow.</dd>
+      <dt>Constellations</dt><dd>Wireless networks: Cassiopeia, Andromeda and Lyra.</dd>
+    </dl>
+    <div class="card" style="margin-top:22px"><h3>Case studies</h3><p>VLAN migration, cross-VLAN NFS, a Docker boot race and a duplicate gateway, each written up as symptom, investigation, root cause and fix.</p><a class="go" href="https://github.com/baldurkilgannon/homelab-network-infrastructure">Read them on GitHub »</a></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap"><span>© 2026 Randall Newsom</span><a href="index.html" style="text-decoration:none">← Return to the portfolio</a></div></footer>
+
+<script>
+{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches||(()=>{try{return localStorage.getItem('motion')==='0'}catch(e){return false}})();
+if(still)document.documentElement.classList.add('still');
+const ls={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const R=document.documentElement;
+const opt=(id,key,cls,def)=>{const b=document.getElementById(id);let on=ls.get(key)?ls.get(key)==='1':def;
+ const set=()=>{R.classList.toggle(cls,!on);b.setAttribute('aria-pressed',on);b.querySelector('b').textContent=on?'on':'off'};set();
+ b.onclick=()=>{on=!on;set();ls.set(key,on?'1':'0')}};
+opt('optVig','dm-vig','novig',true);
+const back=document.getElementById('back');
+const out=document.createElement('div');out.className='outfade';out.setAttribute('aria-hidden','true');document.body.appendChild(out);
+document.querySelectorAll('a[href="index.html"]').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
+ try{sessionStorage.setItem('dm-return','1')}catch(err){}
+ const go=()=>{if(history.length>1&&document.referrer)history.back();else location.href='index.html'};
+ if(still){go();return}document.body.style.transformOrigin=`50% ${scrollY+innerHeight/2}px`;document.documentElement.classList.add('crtoff');setTimeout(()=>{out.classList.add('on');go()},640)}));
+addEventListener('pageshow',ev=>{if(ev.persisted){out.classList.remove('on');document.documentElement.classList.remove('crtoff');document.body.style.transformOrigin=''}});
+
+const zones=[[10,'Orchid','DMZ services: reverse proxy, SSO, Git, wiki'],[60,'Hydra','Containers and the monitoring stack'],[70,'Tempest','Media server with iGPU transcoding'],[80,'Temple','NAS: ZFS mirror plus MergerFS and SnapRAID'],[90,'Flame','Home automation'],[110,'Arrow','VPN egress, isolated']];
+document.getElementById('zones').innerHTML=zones.map(z=>`<tr><td class="v">${z[0]}</td><td>${z[1]}</td><td>${z[2]}</td></tr>`).join('');
+
+const C=300,pt=(r,deg)=>{const a=(deg-90)*Math.PI/180;return[C+r*Math.cos(a),C+r*Math.sin(a)]};
+const inner=[['CRS309','core switch',0],['Gaia','hypervisor',120],['CRS326','edge switch',180],['wAP ax','wireless',240]];
+const outer=zones.map((z,i)=>[z[1],z[0],30+i*60]);
+const rim=[1,10,20,30,40,50,60,70,80,90,110];
+let s=`<svg viewBox="0 0 600 600">`;
+s+=`<circle cx="300" cy="300" r="292" fill="#0d120d" stroke="#c9a84c" stroke-width="3"/><circle cx="300" cy="300" r="262" fill="none" stroke="#8a6e2a" stroke-width="1.2"/>`;
+for(let d=0;d<360;d+=3){const L=d%30===0?9:d%15===0?6:3,[x1,y1]=pt(292,d),[x2,y2]=pt(292-L,d);s+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#8a6e2a" stroke-width="${d%30?0.8:1.4}"/>`}
+rim.forEach((v,i)=>{const d=i*360/rim.length+16,[x,y]=pt(274,d);s+=`<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" font-size="15" fill="#c9a84c" opacity=".85" transform="rotate(${d} ${x} ${y})">${v}</text>`});
+s+=`<circle cx="300" cy="300" r="190" fill="none" stroke="#2a7a2a" stroke-width="1.2" stroke-dasharray="2 6"/><circle cx="300" cy="300" r="112" fill="none" stroke="#7aba7a" stroke-width="1.2"/>`;
+s+=`<ellipse cx="300" cy="300" rx="200" ry="70" fill="none" stroke="#8a6e2a" stroke-width="1" opacity=".6" transform="rotate(-20 300 300)"/>`;
+s+=`<g class="alidade"><line x1="300" y1="30" x2="300" y2="570" stroke="#c9a84c" stroke-width="2" opacity=".55"/><path d="M292 40 L300 22 L308 40Z" fill="#c9a84c" opacity=".8"/></g>`;
+inner.forEach(([n,r,d])=>{const[x,y]=pt(112,d),[a,b]=pt(112,d);s+=`<line x1="300" y1="300" x2="${a}" y2="${b}" stroke="#8a6e2a" stroke-width="1"/><circle cx="${x}" cy="${y}" r="9" fill="#c9a84c"/><circle cx="${x}" cy="${y}" r="3.5" fill="#060a06"/>`;const[lx,ly]=pt(148,d);s+=`<text x="${lx}" y="${ly}" text-anchor="middle" font-size="20" font-weight="700" fill="#e8e2cc" style="paint-order:stroke" stroke="#0d120d" stroke-width="5">${n}</text>`});
+outer.forEach(([n,v,d])=>{const[x,y]=pt(190,d),[a,b]=pt(112,120);s+=`<line x1="${a}" y1="${b}" x2="${x}" y2="${y}" stroke="#2a7a2a" stroke-width="1" opacity=".7"/>`});
+outer.forEach(([n,v,d])=>{const[x,y]=pt(190,d);s+=`<circle cx="${x}" cy="${y}" r="16" fill="#7aba7a" opacity=".15"/><circle cx="${x}" cy="${y}" r="7" fill="#7aba7a"/>`;const[lx,ly]=pt(190,d);const below=ly>300;s+=`<text x="${lx}" y="${below?ly+30:ly-16}" text-anchor="middle" font-size="20" font-weight="700" fill="#e8e2cc" style="paint-order:stroke" stroke="#0d120d" stroke-width="5">${n}<tspan x="${lx}" dy="${below?18:-20}" font-size="15" font-weight="500" fill="#7aba7a">VLAN ${v}</tspan></text>`});
+s+=`<circle cx="300" cy="300" r="34" fill="#c9a84c" opacity=".12"/><circle cx="300" cy="300" r="20" fill="#c9a84c"/><circle cx="300" cy="300" r="8" fill="#060a06"/>`;
+s+=`<text x="300" y="352" text-anchor="middle" font-size="21" font-weight="700" fill="#c9a84c" style="paint-order:stroke" stroke="#0d120d" stroke-width="5">Galatea</text><text x="300" y="372" text-anchor="middle" font-size="15" fill="#a4ab95">firewall</text>`;
+s+=`</svg>`;
+document.getElementById('astro').innerHTML=s;
+
+const cv=document.getElementById('sky'),ctx=cv.getContext('2d');let W,H,D,PX,PY,RMAX,stars=[];
+const mk=()=>{const n=Math.round(Math.min(1000,W*H/2000));stars=Array.from({length:n},()=>{const r=Math.sqrt(Math.random())*RMAX,a=Math.random()*6.283,z=Math.random();return{r,a,s:z<.7?.9+Math.random()*.9:1.3+Math.random()*1.1,o:z<.7?.25+Math.random()*.3:.55+Math.random()*.4,sp:.0006+Math.random()*.0014,ph:Math.random()*6.283,g:Math.random()<.28}})};
+const size=()=>{D=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;ctx.setTransform(D,0,0,D,0,0);PX=W*.82;PY=-H*.18;RMAX=Math.hypot(Math.max(PX,W-PX),H-PY)+40;mk()};size();addEventListener('resize',size);
+let shoot=null,nextShoot=performance.now()+6000+Math.random()*8000;
+function paint(t){ctx.clearRect(0,0,W,H);const rot=still?0:t*0.0000055;
+ for(const s of stars){const a=s.a+rot,x=PX+s.r*Math.cos(a),y=PY+s.r*Math.sin(a);if(x<-4||x>W+4||y<-4||y>H+4)continue;
+  const f=Math.max(0,s.o+(still?0:Math.sin(t*s.sp+s.ph)*s.o*.45));ctx.fillStyle=s.g?`rgba(201,168,76,${f})`:`rgba(150,205,150,${f*.8})`;
+  if(s.s>1.2){ctx.beginPath();ctx.arc(x,y,s.s,0,6.283);ctx.fill();ctx.fillStyle=s.g?`rgba(201,168,76,${f*.18})`:`rgba(150,205,150,${f*.15})`;ctx.beginPath();ctx.arc(x,y,s.s*3.2,0,6.283);ctx.fill()}
+  else{ctx.beginPath();ctx.arc(x,y,s.s/2+.2,0,6.283);ctx.fill()}}
+ if(!still){if(!shoot&&t>nextShoot){const x=Math.random()*W*.8,y=Math.random()*H*.4;shoot={x,y,t0:t,dx:1.6+Math.random(),dy:.6+Math.random()*.5}}
+  if(shoot){const k=(t-shoot.t0)/900;if(k>1){shoot=null;nextShoot=t+9000+Math.random()*12000}else{const L=140,x=shoot.x+shoot.dx*k*380,y=shoot.y+shoot.dy*k*380,gr=ctx.createLinearGradient(x,y,x-shoot.dx*L/2,y-shoot.dy*L/2);gr.addColorStop(0,`rgba(240,217,138,${.8*(1-k)})`);gr.addColorStop(1,'rgba(240,217,138,0)');ctx.strokeStyle=gr;ctx.lineWidth=1.4;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-shoot.dx*L/2,y-shoot.dy*L/2);ctx.stroke()}}
+  requestAnimationFrame(paint)}}
+requestAnimationFrame(paint);
+}
+</script>
+</body>
+</html>
